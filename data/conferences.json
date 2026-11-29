@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-23",
+  "last_updated": "2026-11-30",
   "conferences": [
     {
       "name": "AAAI 2026 (40th AAAI Conference on Artificial Intelligence)",
@@ -2520,7 +2520,7 @@
       "cost": "paid",
       "recurring": true,
       "summary": "AWS最大の年次カンファレンス。クラウド・AI・データの最新サービスと活用事例を大規模に発表。",
-      "status": "upcoming",
+      "status": "ongoing",
       "id": "aws-reinvent-north-america-2026",
       "first_seen": "2026-W14",
       "last_updated": "2026-W14"
@@ -3972,7 +3972,7 @@
       "cost": "unknown",
       "recurring": true,
       "summary": "[要レビュー] ヴィリニュス＆オンライン開催のヨーロッパ最大級ビッグデータカンファレンス。データエンジニア・データサイエンティスト・AIプラクティショナー向け。",
-      "status": "upcoming",
+      "status": "ended",
       "first_seen": "2026-W17",
       "last_updated": "2026-W17"
     },
@@ -9023,7 +9023,7 @@
       "cost": "paid",
       "recurring": true,
       "summary": "DevOps専門カンファレンスのミュンヘン版。ワークショップ・本会議・ブートキャンプで構成される5日間のハイブリッド開催。",
-      "status": "upcoming",
+      "status": "ongoing",
       "first_seen": "2026-W40",
       "last_updated": "2026-W40"
     },
@@ -10016,6 +10016,44 @@
       "status": "upcoming",
       "first_seen": "2026-W48",
       "last_updated": "2026-W48"
+    },
+    {
+      "id": "findy-data-engineering-summit-jp-2026",
+      "name": "Data Engineering Summit 2026（Findy）",
+      "dates": {
+        "start": "2026-10-09",
+        "end": "2026-10-09"
+      },
+      "location": {
+        "city": "Tokyo",
+        "country": "Japan",
+        "region": "Japan"
+      },
+      "format": "in-person",
+      "url": "https://data-engineering-summit.findy-tools.io/2026",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "データエンジニアリング",
+        "データプラットフォーム"
+      ],
+      "topics": [
+        "data engineering",
+        "data platform",
+        "generative AI",
+        "Databricks",
+        "Snowflake",
+        "Google Cloud"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "ファインディ主催のデータエンジニア向けカンファレンス。生成AI時代のデータ基盤構築と利活用がテーマ。東京・八重洲でオフライン開催。",
+      "status": "ended",
+      "first_seen": "2026-W49",
+      "last_updated": "2026-W49"
     }
   ]
 }
