@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-07",
   "conferences": [
     {
       "name": "AAAI 2026 (40th AAAI Conference on Artificial Intelligence)",
@@ -2520,7 +2520,7 @@
       "cost": "paid",
       "recurring": true,
       "summary": "AWS最大の年次カンファレンス。クラウド・AI・データの最新サービスと活用事例を大規模に発表。",
-      "status": "ongoing",
+      "status": "ended",
       "id": "aws-reinvent-north-america-2026",
       "first_seen": "2026-W14",
       "last_updated": "2026-W14"
@@ -2557,7 +2557,7 @@
       "cost": "paid",
       "recurring": true,
       "summary": "機械学習・ニューラルネットワークの最高峰会議。2026年はシドニーとアトランタの2拠点開催。",
-      "status": "upcoming",
+      "status": "ongoing",
       "id": "neurips-apac-2026",
       "first_seen": "2026-W14",
       "last_updated": "2026-W14"
@@ -2595,7 +2595,7 @@
       "cost": "paid",
       "recurring": true,
       "summary": "Linux Foundation主催のオープンソースサミット日本版。クラウド・AI・セキュリティ等の幅広い技術を網羅。",
-      "status": "upcoming",
+      "status": "ongoing",
       "id": "open-source-summit-japan-jp-2026",
       "first_seen": "2026-W14",
       "last_updated": "2026-W14"
@@ -3746,7 +3746,7 @@
       "cost": "unknown",
       "recurring": true,
       "summary": "ガートナー主催のI&O・クラウド戦略リーダー向け専門コンファレンス。ハイブリッドクラウド・AI/エージェント型AI・コスト最適化・AIOpsをカバー。",
-      "status": "upcoming",
+      "status": "ended",
       "first_seen": "2026-W15",
       "last_updated": "2026-W15"
     },
@@ -9023,7 +9023,7 @@
       "cost": "paid",
       "recurring": true,
       "summary": "DevOps専門カンファレンスのミュンヘン版。ワークショップ・本会議・ブートキャンプで構成される5日間のハイブリッド開催。",
-      "status": "ongoing",
+      "status": "ended",
       "first_seen": "2026-W40",
       "last_updated": "2026-W40"
     },
@@ -9059,7 +9059,7 @@
       "cost": "paid",
       "recurring": true,
       "summary": "ODSC主催の2日間ワークショップ主体サミット。Build・Apply・Lead・AI Engineering Fundamentals の4トラックで業務へのAI定着を扱う。",
-      "status": "upcoming",
+      "status": "ended",
       "first_seen": "2026-W40",
       "last_updated": "2026-W40"
     },
@@ -9680,7 +9680,7 @@
       "cost": "free",
       "recurring": true,
       "summary": "人工知能学会データ協創研究会（SIG-DC）の第4回研究会。開催は 12/5（土）午前のみで、合同研究会 SIGAIs 2026（12/3〜5）内で慶應義塾大学日吉キャンパスにて。テーマは「データ協創」および一般。招待講演は水門善之氏（慶應大）。参加無料（SIGAIs の参加登録）。発表申込は締切済み、プログラムは未掲載。",
-      "status": "upcoming",
+      "status": "ended",
       "first_seen": "2026-W44",
       "last_updated": "2026-W44"
     },
@@ -9718,7 +9718,7 @@
       "cost": "free",
       "recurring": true,
       "summary": "人工知能学会の研究会が一堂に会する合同研究会。慶應義塾大学日吉キャンパス 協生館・来往舎で現地開催。すべての研究会・合同企画への参加（発表・聴講）が無料。データ協創（DC）、SWO、KBS、AGI など本リストの研究会が参加。研究会横断ポスターセッションあり。",
-      "status": "upcoming",
+      "status": "ended",
       "first_seen": "2026-W44",
       "last_updated": "2026-W44"
     },
@@ -9833,7 +9833,7 @@
       "cost": "unknown",
       "recurring": true,
       "summary": "ルクセンブルク国立データサービス(LNDS)主催の年次データ・AIカンファレンス（第4回）。データスペースやDataspace Protocol標準化、データガバナンス、AI活用事例を扱う。欧州コンベンションセンター開催。",
-      "status": "upcoming",
+      "status": "ended",
       "first_seen": "2026-W46",
       "last_updated": "2026-W46"
     },
@@ -10054,6 +10054,45 @@
       "status": "ended",
       "first_seen": "2026-W49",
       "last_updated": "2026-W49"
+    },
+    {
+      "id": "data-spaces-symposium-eu-2027",
+      "name": "Data Spaces Symposium 2027 (Value at Scale, Trust by Design)",
+      "dates": {
+        "start": "2027-03-09",
+        "end": "2027-03-10"
+      },
+      "location": {
+        "city": "Brussels",
+        "country": "Belgium",
+        "region": "Europe"
+      },
+      "format": "in-person",
+      "url": "https://www.data-spaces-symposium.eu/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "Data Spaces / データ連携",
+        "データプラットフォーム",
+        "ビジネス / DX"
+      ],
+      "topics": [
+        "data spaces",
+        "IDSA",
+        "Gaia-X",
+        "BDVA",
+        "DSSC",
+        "European Data Spaces Awards"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "欧州データスペースの旗艦イベント第5回。DSSC主催、IDSA・Gaia-X・BDVA共催。ブリュッセルThe EGGで2日間16セッション、European Data Spaces Awards授賞式も実施。",
+      "status": "upcoming",
+      "first_seen": "2026-W50",
+      "last_updated": "2026-W50"
     }
   ]
 }
