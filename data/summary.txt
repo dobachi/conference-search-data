@@ -1,5 +1,5 @@
-# Conference Summary (276 total: 112 upcoming, 2 ongoing, 162 ended)
-# Generated: 2026-12-07
+# Conference Summary (279 total: 113 upcoming, 0 ongoing, 166 ended)
+# Generated: 2026-12-14
 # Format: id | name | start~end | region | status | categories
 
 aaai-apac-2026 | AAAI 2026 (40th AAAI Conference on Artificial Intelligence) | 2026-01-20~2026-01-27 | Asia-Pacific | ended | AI / 機械学習
@@ -164,10 +164,10 @@ odsc-ai-nyc-north-america-2026 | ODSC AI NYC 2026 (AI for Work Summit) | 2026-12
 data-summit-luxembourg-eu-2026 | Data Summit Luxembourg 2026 (From data to AI – The journey to impact continues) | 2026-12-02~2026-12-02 | Europe | ended | Data Spaces / データ連携, AI / 機械学習, ビジネス / DX
 jsai-sigais-jp-2026 | 人工知能学会 合同研究会2026 (JSAI SIGAIs 2026) | 2026-12-03~2026-12-05 | Japan | ended | AI / 機械学習
 jsai-sig-dc-4-jp-2026 | 人工知能学会 データ協創研究会 第4回研究会 (JSAI SIG-DC 4th Meeting) 2026 — 12/5(土) 午前 | 2026-12-05~2026-12-05 | Japan | ended | Data Spaces / データ連携, AI / 機械学習
-neurips-apac-2026 | NeurIPS 2026 (40th Conference on Neural Information Processing Systems) | 2026-12-06~2026-12-12 | Asia-Pacific | ongoing | AI / 機械学習
-open-source-summit-japan-jp-2026 | Open Source Summit Japan 2026 | 2026-12-07~2026-12-09 | Japan | ongoing | クラウド / インフラ, データエンジニアリング
-ai-summit-new-york-north-america-2026 | The AI Summit New York 2026 | 2026-12-09~2026-12-10 | North America | upcoming | AI / 機械学習, ビジネス / DX
-ipsj-eip114-spt65-csec115-jp-2026 | 第114回EIP・第65回SPT・第115回CSEC合同研究発表会 (IPSJ SIG-EIP/SPT/CSEC Joint Meeting) 2026 | 2026-12-10~2026-12-11 | Japan | upcoming | PETs
+neurips-apac-2026 | NeurIPS 2026 (40th Conference on Neural Information Processing Systems) | 2026-12-06~2026-12-12 | Asia-Pacific | ended | AI / 機械学習
+open-source-summit-japan-jp-2026 | Open Source Summit Japan 2026 | 2026-12-07~2026-12-09 | Japan | ended | クラウド / インフラ, データエンジニアリング
+ai-summit-new-york-north-america-2026 | The AI Summit New York 2026 | 2026-12-09~2026-12-10 | North America | ended | AI / 機械学習, ビジネス / DX
+ipsj-eip114-spt65-csec115-jp-2026 | 第114回EIP・第65回SPT・第115回CSEC合同研究発表会 (IPSJ SIG-EIP/SPT/CSEC Joint Meeting) 2026 | 2026-12-10~2026-12-11 | Japan | ended | PETs
 ces-north-america-2027 | CES 2027 | 2027-01-06~2027-01-09 | North America | upcoming | ビジネス / DX
 wef-davos-eu-2027 | World Economic Forum Annual Meeting 2027 (Davos) | 2027-01-18~2027-01-22 | Europe | upcoming | ビジネス / DX
 cidr-eu-2027 | CIDR 2027 (Conference on Innovative Data Systems Research) | 2027-01-24~2027-01-27 | Europe | upcoming | データプラットフォーム, データエンジニアリング
@@ -184,6 +184,7 @@ wsdm-apac-2027 | WSDM 2027 (20th ACM International Conference on Web Search and 
 aaai-north-america-2027 | AAAI-27 (41st AAAI Conference on Artificial Intelligence) | 2027-02-16~2027-02-23 | North America | upcoming | AI / 機械学習
 sre-kaigi-jp-2027 | SRE Kaigi 2027 | 2027-02-20~2027-02-20 | Japan | upcoming | クラウド / インフラ
 gartner-cio-lf-phoenix-north-america-2027 | Gartner CIO Leadership Forum 2027 Phoenix | 2027-02-22~2027-02-23 | North America | upcoming | ビジネス / DX
+cdao-uk-eu-2027 | CDAO UK 2027 (Data, AI & Security Summit UK) | 2027-02-23~2027-02-24 | Europe | upcoming | データインテリジェンス, AI / 機械学習, ビジネス / DX
 platformcon-live-day-sf-north-america-2027 | PlatformCon 2027 Live Day San Francisco | 2027-02-24~2027-02-24 | North America | upcoming | クラウド / インフラ
 mlds-india-apac-2027 | MLDS 2027 (Machine Learning Developers Summit) | 2027-02-25~2027-03-05 | Asia-Pacific | upcoming | AI / 機械学習
 cdao-financial-services-north-america-2027 | CDAO Financial Services 2027 | 2027-03-01~2027-03-02 | North America | upcoming | データインテリジェンス, AI / 機械学習
@@ -220,6 +221,7 @@ cio-transformation-assembly-atlanta-north-america-2027 | Digital Enterprise CIO 
 japan-dx-week-spring-jp-2027 | Japan DX Week 春 2027 (Japan IT Week / DX Week Spring) | 2027-04-07~2027-04-09 | Japan | upcoming | ビジネス / DX
 google-cloud-next-north-america-2027 | Google Cloud Next 2027 | 2027-04-13~2027-04-15 | North America | upcoming | AI / 機械学習, データインテリジェンス
 qcon-london-eu-2027 | QCon London 2027 | 2027-04-13~2027-04-15 | Europe | upcoming | クラウド / インフラ, データエンジニアリング
+analytics-unite-north-america-2027 | Analytics Unite 2027 | 2027-04-14~2027-04-16 | North America | upcoming | データインテリジェンス, ビジネス / DX
 mlcon-amsterdam-eu-2027 | MLcon Amsterdam 2027 | 2027-04-19~2027-04-23 | Europe | upcoming | AI / 機械学習
 nextech-week-spring-jp-2027 | NexTech Week 2027 春 | 2027-04-21~2027-04-23 | Japan | upcoming | ビジネス / DX
 aim-orlando-north-america-2027 | AIM 2027 (4th International Conference on Artificial Intelligence and Machine Learning) | 2027-04-26~2027-04-28 | North America | upcoming | AI / 機械学習
@@ -241,6 +243,7 @@ data-innovation-summit-eu-2027 | Data Innovation Summit 2027 (Nordics) | 2027-05
 mit-sloan-cio-symposium-north-america-2027 | MIT Sloan CIO Symposium 2027 | 2027-05-18~2027-05-18 | North America | upcoming | ビジネス / DX, AI / 機械学習
 enterprise-it-conference-jp-2027 | Enterprise IT CONFERENCE 2027 | 2027-05-18~2027-05-18 | Japan | upcoming | ビジネス / DX, AI / 機械学習
 cloud-ai-infrastructure-frankfurt-eu-2027 | Cloud & AI Infrastructure Frankfurt 2027 | 2027-05-19~2027-05-20 | Europe | upcoming | クラウド / インフラ, AI / 機械学習
+idc-cio-summit-uk-eu-2027 | IDC CIO Summit UK 2027 (The CIO Shift 2027) | 2027-05-20~2027-05-20 | Europe | upcoming | ビジネス / DX
 red-hat-summit-north-america-2027 | Red Hat Summit 2027 | 2027-05-25~2027-05-27 | North America | upcoming | クラウド / インフラ
 iapp-canada-symposium-north-america-2027 | IAPP Canada Symposium 2027 | 2027-05-25~2027-05-28 | North America | upcoming | PETs, ビジネス / DX
 data-mesh-live-eu-2027 | Data Mesh Live 2027 | 2027-05-31~2027-06-01 | Europe | upcoming | データプラットフォーム, データエンジニアリング

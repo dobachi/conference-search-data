@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-14",
   "conferences": [
     {
       "name": "AAAI 2026 (40th AAAI Conference on Artificial Intelligence)",
@@ -2557,7 +2557,7 @@
       "cost": "paid",
       "recurring": true,
       "summary": "機械学習・ニューラルネットワークの最高峰会議。2026年はシドニーとアトランタの2拠点開催。",
-      "status": "ongoing",
+      "status": "ended",
       "id": "neurips-apac-2026",
       "first_seen": "2026-W14",
       "last_updated": "2026-W14"
@@ -2595,7 +2595,7 @@
       "cost": "paid",
       "recurring": true,
       "summary": "Linux Foundation主催のオープンソースサミット日本版。クラウド・AI・セキュリティ等の幅広い技術を網羅。",
-      "status": "ongoing",
+      "status": "ended",
       "id": "open-source-summit-japan-jp-2026",
       "first_seen": "2026-W14",
       "last_updated": "2026-W14"
@@ -9095,7 +9095,7 @@
       "cost": "paid",
       "recurring": true,
       "summary": "Javits Center で開催される企業向けAIサミット。11トラック・350名超の登壇者・200社超の出展で実用AIの事例を扱う。",
-      "status": "upcoming",
+      "status": "ended",
       "first_seen": "2026-W40",
       "last_updated": "2026-W40"
     },
@@ -9640,7 +9640,7 @@
       "cost": "paid",
       "recurring": true,
       "summary": "情報処理学会 EIP・SPT・CSEC 研究会の合同研究発表会（毎年 12 月開催、近年は発表 21〜37 件）。下呂交流会館アクティブ（岐阜県下呂市）で現地開催のみ。テーマはセキュリティ、知的財産、プライバシー、技術と法、トラスト。参加申込はマイページから事前に。研究会登録会員 0 円、正会員 2,750 円、非会員 3,850 円。発表申込は締切済み。",
-      "status": "upcoming",
+      "status": "ended",
       "first_seen": "2026-W44",
       "last_updated": "2026-W44",
       "notes": "notes/conferences/ipsj-eip114-spt65-csec115-jp-2026.md"
@@ -10093,6 +10093,117 @@
       "status": "upcoming",
       "first_seen": "2026-W50",
       "last_updated": "2026-W50"
+    },
+    {
+      "id": "cdao-uk-eu-2027",
+      "name": "CDAO UK 2027 (Data, AI & Security Summit UK)",
+      "dates": {
+        "start": "2027-02-23",
+        "end": "2027-02-24"
+      },
+      "location": {
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "Europe"
+      },
+      "format": "in-person",
+      "url": "https://uk-dais.coriniumintelligence.com/cdao-uk",
+      "cfp": {
+        "deadline": "",
+        "url": "https://uk-dais.coriniumintelligence.com/request-to-speak",
+        "status": "open"
+      },
+      "categories": [
+        "データインテリジェンス",
+        "AI / 機械学習",
+        "ビジネス / DX"
+      ],
+      "topics": [
+        "cdao",
+        "data-strategy",
+        "data-governance",
+        "ai-governance",
+        "agentic-ai"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "Corinium主催のCDO・アナリティクス責任者向けフォーラム。2027年はData, AI & Security Summit UKの1ステージとして、ロンドンのTOGETHER at 88 Wood Streetで開催。",
+      "status": "upcoming",
+      "first_seen": "2026-W51",
+      "last_updated": "2026-W51"
+    },
+    {
+      "id": "analytics-unite-north-america-2027",
+      "name": "Analytics Unite 2027",
+      "dates": {
+        "start": "2027-04-14",
+        "end": "2027-04-16"
+      },
+      "location": {
+        "city": "Chicago",
+        "country": "United States",
+        "region": "North America"
+      },
+      "format": "in-person",
+      "url": "https://www.analyticsunite.com/",
+      "cfp": {
+        "deadline": "",
+        "url": "https://www.analyticsunite.com/2027/become-a-speaker",
+        "status": "open"
+      },
+      "categories": [
+        "データインテリジェンス",
+        "ビジネス / DX"
+      ],
+      "topics": [
+        "retail",
+        "cpg",
+        "analytics",
+        "enterprise-ai",
+        "data-collaboration"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "小売・消費財（CPG）業界のアナリティクスリーダー向け3日間サミット。テーマは「The Next Advantage」。Consumer Goods Technology主催、会場はRadisson Blu Aqua Hotel。",
+      "status": "upcoming",
+      "first_seen": "2026-W51",
+      "last_updated": "2026-W51"
+    },
+    {
+      "id": "idc-cio-summit-uk-eu-2027",
+      "name": "IDC CIO Summit UK 2027 (The CIO Shift 2027)",
+      "dates": {
+        "start": "2027-05-20",
+        "end": "2027-05-20"
+      },
+      "location": {
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "Europe"
+      },
+      "format": "in-person",
+      "url": "https://event.idc.com/event/cio-summit-uk/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "ビジネス / DX"
+      ],
+      "topics": [
+        "cio",
+        "digital-sovereignty",
+        "ai-governance",
+        "cyber-resilience",
+        "finops"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "IDCのCIO向け1日サミット（2027シリーズ）。テーマは「Resilience, Risk, and Reinvention」。AI活用、デジタル主権、サイバーレジリエンス等を扱う。会場はPark Hyatt London River Thames。",
+      "status": "upcoming",
+      "first_seen": "2026-W51",
+      "last_updated": "2026-W51"
     }
   ]
 }
