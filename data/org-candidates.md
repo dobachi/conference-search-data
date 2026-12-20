@@ -21,3 +21,7 @@
 - 2026-W44 | DAMA Japan | https://www.dama-japan.org/ | dama-international の groups または独立エントリ候補。未調査
 - 2026-W44 | Eclipse Dataspace Components (EDC) | https://projects.eclipse.org/projects/technology.edc | eclipse-dataspace-wg の outputs に追記する候補。未調査
 - 2026-W46 | Luxembourg National Data Service (LNDS) | https://www.lnds.lu | Data Summit Luxembourg 主催（data-summit-luxembourg-eu-2026）。IDSA メンバー
+- 2026-W52 | IEEE Signal Processing Society (SPS) | https://signalprocessingsociety.org/ | ICASSP 2027 主催（icassp-north-america-2027）
+- 2026-W52 | Computer Vision Foundation (CVF) | https://www.thecvf.com/ | WACV 2027 共催（wacv-north-america-2027）
+- 2026-W52 | IEEE Computer Society | https://www.computer.org/ | WACV 2027 共催（wacv-north-america-2027）、IEEE CAI 2027 関係学会（ieee-cai-apac-2027）
+- 2026-W52 | PowerShell.org | https://powershell.org/ | PowerShell + DevOps Global Summit 2027 主催（powershell-devops-global-summit-north-america-2027）

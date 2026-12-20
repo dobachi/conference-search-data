@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-21",
   "conferences": [
     {
       "name": "AAAI 2026 (40th AAAI Conference on Artificial Intelligence)",
@@ -4875,7 +4875,7 @@
       "cfp": {
         "deadline": "2026-10-11",
         "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/cfp/",
-        "status": "open"
+        "status": "closed"
       },
       "categories": [
         "クラウド / インフラ"
@@ -4892,7 +4892,7 @@
       "summary": "[要レビュー] CNCFフラッグシップカンファレンスのヨーロッパ版。バルセロナで開催予定。",
       "status": "upcoming",
       "first_seen": "2026-W24",
-      "last_updated": "2026-W40"
+      "last_updated": "2026-W52"
     },
     {
       "id": "kubecon-cloudnativecon-north-america-north-america-2027",
@@ -4907,7 +4907,7 @@
         "region": "North America"
       },
       "format": "in-person",
-      "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/",
+      "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2027/",
       "cfp": {
         "deadline": "",
         "url": "",
@@ -4928,7 +4928,7 @@
       "summary": "[要レビュー] CNCFフラッグシップカンファレンスの北米版。ニューオーリンズで開催予定。",
       "status": "upcoming",
       "first_seen": "2026-W24",
-      "last_updated": "2026-W24"
+      "last_updated": "2026-W52"
     },
     {
       "name": "World Data Summit 2026 (European Edition)",
@@ -10204,6 +10204,1011 @@
       "status": "upcoming",
       "first_seen": "2026-W51",
       "last_updated": "2026-W51"
+    },
+    {
+      "id": "wacv-north-america-2027",
+      "name": "WACV 2027 (IEEE/CVF Winter Conference on Applications of Computer Vision)",
+      "dates": {
+        "start": "2027-01-04",
+        "end": "2027-01-08"
+      },
+      "location": {
+        "city": "Lake Buena Vista",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "in-person",
+      "url": "https://wacv.thecvf.com/Conferences/2027",
+      "cfp": {
+        "deadline": "2026-08-28",
+        "url": "https://wacv.thecvf.com/Conferences/2027/CallForPapers",
+        "status": "closed"
+      },
+      "categories": [
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "computer vision",
+        "applications",
+        "deep learning"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "コンピュータビジョンの応用に関するIEEE/CVF共催の国際会議。1/4〜5がワークショップ、1/6〜8が本会議で、フロリダ州で開催。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "humanx-north-america-2027",
+      "name": "HumanX 2027",
+      "dates": {
+        "start": "2027-03-08",
+        "end": "2027-03-10"
+      },
+      "location": {
+        "city": "Las Vegas",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "in-person",
+      "url": "https://www.humanx.co/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "AI / 機械学習",
+        "ビジネス / DX"
+      ],
+      "topics": [
+        "enterprise AI",
+        "AI adoption",
+        "startups"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "企業におけるAIの構築・調達・導入を扱うビジネス向けAIカンファレンス。ラスベガスのMandalay Bayで開催。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "powershell-devops-global-summit-north-america-2027",
+      "name": "PowerShell + DevOps Global Summit 2027",
+      "dates": {
+        "start": "2027-04-05",
+        "end": "2027-04-08"
+      },
+      "location": {
+        "city": "Orlando",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "in-person",
+      "url": "https://powershellsummit.org/",
+      "cfp": {
+        "deadline": "2026-08-31",
+        "url": "https://sessionize.com/pshsummit27/",
+        "status": "closed"
+      },
+      "categories": [
+        "クラウド / インフラ"
+      ],
+      "topics": [
+        "PowerShell",
+        "automation",
+        "DevOps",
+        "security"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "PowerShell.org主催のコミュニティカンファレンス。PowerShellによる自動化、DevOps、セキュリティ、クラウド運用を扱う。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "icassp-north-america-2027",
+      "name": "ICASSP 2027 (IEEE International Conference on Acoustics, Speech, and Signal Processing)",
+      "dates": {
+        "start": "2027-05-16",
+        "end": "2027-05-21"
+      },
+      "location": {
+        "city": "Toronto",
+        "country": "Canada",
+        "region": "North America"
+      },
+      "format": "in-person",
+      "url": "https://2027.ieeeicassp.org/",
+      "cfp": {
+        "deadline": "2026-09-23",
+        "url": "https://2027.ieeeicassp.org/call-for-papers/",
+        "status": "closed"
+      },
+      "categories": [
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "speech",
+        "signal processing",
+        "acoustics",
+        "machine learning"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "IEEE Signal Processing Society主催の音響・音声・信号処理の国際会議。音声認識や機械学習の研究発表が行われ、トロントで開催。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "devopscon-san-diego-north-america-2027",
+      "name": "DevOpsCon San Diego 2027",
+      "dates": {
+        "start": "2027-05-24",
+        "end": "2027-05-28"
+      },
+      "location": {
+        "city": "San Diego",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "hybrid",
+      "url": "https://devopscon.io/",
+      "cfp": {
+        "deadline": "2026-12-07",
+        "url": "https://callforpapers.sandsmedia.com/",
+        "status": "closed"
+      },
+      "categories": [
+        "クラウド / インフラ"
+      ],
+      "topics": [
+        "DevOps",
+        "platform engineering",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "S&S Media主催のDevOpsCon米国西海岸版。プラットフォームエンジニアリング、Kubernetes、CI/CD、DevSecOpsを扱う。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "mlcon-san-diego-north-america-2027",
+      "name": "MLcon San Diego 2027",
+      "dates": {
+        "start": "2027-05-24",
+        "end": "2027-05-28"
+      },
+      "location": {
+        "city": "San Diego",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "hybrid",
+      "url": "https://mlconference.ai/",
+      "cfp": {
+        "deadline": "2026-12-07",
+        "url": "https://callforpapers.sandsmedia.com/",
+        "status": "closed"
+      },
+      "categories": [
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "generative AI",
+        "ML engineering",
+        "MLOps"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "S&S Media主催の機械学習カンファレンス。生成AI、機械学習エンジニアリング、MLOpsを扱い、現地とオンラインの両方で参加できる。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "devops-pro-europe-eu-2027",
+      "name": "DevOps Pro Europe 2027",
+      "dates": {
+        "start": "2027-05-25",
+        "end": "2027-05-28"
+      },
+      "location": {
+        "city": "Riga",
+        "country": "Latvia",
+        "region": "Europe"
+      },
+      "format": "in-person",
+      "url": "https://devopsproeurope.eu/",
+      "cfp": {
+        "deadline": "",
+        "url": "https://airtable.com/appHxAEL0xN1OErFQ/pag3NDDzoyeWtaF4H/form",
+        "status": "open"
+      },
+      "categories": [
+        "クラウド / インフラ"
+      ],
+      "topics": [
+        "DevOps",
+        "platform engineering",
+        "Kubernetes",
+        "SRE",
+        "DevSecOps"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "第9回となる欧州のDevOpsカンファレンス。プラットフォームエンジニアリング、SRE、DevSecOps、AIOpsを扱い、リガで開催。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "superai-london-eu-2027",
+      "name": "SuperAI London 2027",
+      "dates": {
+        "start": "2027-05-26",
+        "end": "2027-05-27"
+      },
+      "location": {
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "Europe"
+      },
+      "format": "in-person",
+      "url": "https://www.superai.com/",
+      "cfp": {
+        "deadline": "",
+        "url": "https://www.superai.com/london/speakers",
+        "status": "open"
+      },
+      "categories": [
+        "AI / 機械学習",
+        "ビジネス / DX"
+      ],
+      "topics": [
+        "AI industry",
+        "startups",
+        "enterprise AI"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "AI業界全般を扱う大型カンファレンスSuperAIのロンドン版。会場はOlympia。9月にはシンガポール版も開催される。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "ai-con-usa-north-america-2027",
+      "name": "AI Con USA 2027",
+      "dates": {
+        "start": "2027-06-06",
+        "end": "2027-06-11"
+      },
+      "location": {
+        "city": "Seattle",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "hybrid",
+      "url": "https://aiconusa.ai/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "applied AI",
+        "AIOps",
+        "agentic workflows",
+        "AI in SDLC"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "応用AI・機械学習の実務者向けカンファレンス。AIOps、開発プロセスへのAI適用、エージェント活用を扱う。シアトルとオンラインで開催。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "devopscon-london-eu-2027",
+      "name": "DevOpsCon London 2027",
+      "dates": {
+        "start": "2027-06-07",
+        "end": "2027-06-11"
+      },
+      "location": {
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "Europe"
+      },
+      "format": "hybrid",
+      "url": "https://devopscon.io/london/",
+      "cfp": {
+        "deadline": "2027-01-11",
+        "url": "https://callforpapers.sandsmedia.com/",
+        "status": "open"
+      },
+      "categories": [
+        "クラウド / インフラ"
+      ],
+      "topics": [
+        "DevOps",
+        "platform engineering",
+        "Kubernetes",
+        "DevSecOps"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "S&S Media主催のDevOpsConロンドン版。プラットフォームエンジニアリング、Kubernetes、CI/CDを扱い、現地とオンラインで開催。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "mlcon-london-eu-2027",
+      "name": "MLcon London 2027",
+      "dates": {
+        "start": "2027-06-07",
+        "end": "2027-06-11"
+      },
+      "location": {
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "Europe"
+      },
+      "format": "hybrid",
+      "url": "https://mlconference.ai/",
+      "cfp": {
+        "deadline": "2027-01-11",
+        "url": "https://callforpapers.sandsmedia.com/",
+        "status": "open"
+      },
+      "categories": [
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "generative AI",
+        "ML engineering",
+        "MLOps"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "S&S Media主催の機械学習カンファレンスのロンドン版。生成AI、機械学習エンジニアリング、MLOpsを扱う。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "ai-summit-london-eu-2027",
+      "name": "The AI Summit London 2027",
+      "dates": {
+        "start": "2027-06-09",
+        "end": "2027-06-10"
+      },
+      "location": {
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "Europe"
+      },
+      "format": "in-person",
+      "url": "https://london.theaisummit.com/",
+      "cfp": {
+        "deadline": "",
+        "url": "https://london.theaisummit.com/conference-speakers/submit-speaker/",
+        "status": "open"
+      },
+      "categories": [
+        "AI / 機械学習",
+        "ビジネス / DX"
+      ],
+      "topics": [
+        "enterprise AI",
+        "commercial AI",
+        "generative AI"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "Informa主催の商用・エンタープライズAIイベントのロンドン版。会場はTobacco Dock。登壇応募は随時審査される。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "cloud-native-zurich-eu-2027",
+      "name": "Cloud Native Zürich 2027",
+      "dates": {
+        "start": "2027-06-09",
+        "end": "2027-06-10"
+      },
+      "location": {
+        "city": "Zürich",
+        "country": "Switzerland",
+        "region": "Europe"
+      },
+      "format": "in-person",
+      "url": "https://cloudnativezurich.ch/",
+      "cfp": {
+        "deadline": "2027-03-31",
+        "url": "https://sessionize.com/cloud-native-zurich-2027/",
+        "status": "not-announced"
+      },
+      "categories": [
+        "クラウド / インフラ"
+      ],
+      "topics": [
+        "cloud native",
+        "Kubernetes",
+        "open source"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "コミュニティ運営のクラウドネイティブカンファレンス。6/9がワークショップ、6/10が本会議。CFPは2027年1月に受付開始予定。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "devopscon-berlin-eu-2027",
+      "name": "DevOpsCon Berlin 2027",
+      "dates": {
+        "start": "2027-06-14",
+        "end": "2027-06-18"
+      },
+      "location": {
+        "city": "Berlin",
+        "country": "Germany",
+        "region": "Europe"
+      },
+      "format": "hybrid",
+      "url": "https://devopscon.io/",
+      "cfp": {
+        "deadline": "2027-01-18",
+        "url": "https://callforpapers.sandsmedia.com/",
+        "status": "open"
+      },
+      "categories": [
+        "クラウド / インフラ"
+      ],
+      "topics": [
+        "DevOps",
+        "platform engineering",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "S&S Media主催のDevOpsConベルリン版。プラットフォームエンジニアリング、Kubernetes、CI/CD、DevSecOpsを扱う。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "mlcon-munich-eu-2027",
+      "name": "MLcon Munich 2027",
+      "dates": {
+        "start": "2027-06-21",
+        "end": "2027-06-25"
+      },
+      "location": {
+        "city": "Munich",
+        "country": "Germany",
+        "region": "Europe"
+      },
+      "format": "hybrid",
+      "url": "https://mlconference.ai/",
+      "cfp": {
+        "deadline": "2027-01-18",
+        "url": "https://callforpapers.sandsmedia.com/",
+        "status": "open"
+      },
+      "categories": [
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "generative AI",
+        "ML engineering",
+        "MLOps"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "S&S Media主催の機械学習カンファレンスのミュンヘン版。生成AI、機械学習エンジニアリング、MLOpsを扱う。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "raise-summit-eu-2027",
+      "name": "RAISE Summit 2027",
+      "dates": {
+        "start": "2027-07-06",
+        "end": "2027-07-08"
+      },
+      "location": {
+        "city": "Paris",
+        "country": "France",
+        "region": "Europe"
+      },
+      "format": "in-person",
+      "url": "https://www.raisesummit.com/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "AI / 機械学習",
+        "ビジネス / DX"
+      ],
+      "topics": [
+        "AI leadership",
+        "enterprise AI",
+        "AI ROI"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "経営層向けのAIサミット。企業でのAI導入と投資対効果を扱う。パリのPalais des Congrèsとヴェルサイユ宮殿で開催。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "icml-sa-2027",
+      "name": "ICML 2027 (44th International Conference on Machine Learning)",
+      "dates": {
+        "start": "2027-07-31",
+        "end": "2027-08-06"
+      },
+      "location": {
+        "city": "Rio de Janeiro",
+        "country": "Brazil",
+        "region": "South America"
+      },
+      "format": "in-person",
+      "url": "https://icml.cc/Conferences/2027",
+      "cfp": {
+        "deadline": "2027-01-22",
+        "url": "https://icml.cc/Conferences/2027/CallForPapers",
+        "status": "open"
+      },
+      "categories": [
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "machine learning",
+        "deep learning",
+        "research"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "機械学習分野の主要国際会議の第44回。リオデジャネイロで開催。アブストラクト締切は2027/1/14、論文締切は1/22。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "ai4-north-america-2027",
+      "name": "Ai4 2027",
+      "dates": {
+        "start": "2027-08-02",
+        "end": "2027-08-05"
+      },
+      "location": {
+        "city": "Las Vegas",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "in-person",
+      "url": "https://ai4.com/",
+      "cfp": {
+        "deadline": "",
+        "url": "https://ai4.com/application-speaker/",
+        "status": "open"
+      },
+      "categories": [
+        "AI / 機械学習",
+        "ビジネス / DX"
+      ],
+      "topics": [
+        "enterprise AI",
+        "generative AI",
+        "AI agents"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "業界横断でAIの実応用を扱う北米の大型カンファレンス。ラスベガスのThe Venetianで開催。登壇応募を受付中。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "ijcai-jp-2027",
+      "name": "IJCAI 2027 (36th International Joint Conference on Artificial Intelligence)",
+      "dates": {
+        "start": "2027-08-07",
+        "end": "2027-08-13"
+      },
+      "location": {
+        "city": "Kyoto",
+        "country": "Japan",
+        "region": "Japan"
+      },
+      "format": "in-person",
+      "url": "https://2027.ijcai.org/",
+      "cfp": {
+        "deadline": "2027-01-11",
+        "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+        "status": "open"
+      },
+      "categories": [
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "artificial intelligence",
+        "machine learning",
+        "research"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "AI全分野を扱う主要国際会議の第36回。京都で開催され、8/15〜17に中国・横琴でサテライトも実施。論文締切は2027/1/11。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "ai-infra-summit-north-america-2027",
+      "name": "AI Infra Summit 2027",
+      "dates": {
+        "start": "2027-08-30",
+        "end": "2027-09-02"
+      },
+      "location": {
+        "city": "San Jose",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "in-person",
+      "url": "https://www.ai-infra-summit.com/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "クラウド / インフラ",
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "AI infrastructure",
+        "compute",
+        "data center"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "Kisaco Research主催、10周年を迎えるAIインフラのカンファレンス。計算基盤、データ移動、データセンターを扱う。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "superai-singapore-apac-2027",
+      "name": "SuperAI Singapore 2027",
+      "dates": {
+        "start": "2027-09-08",
+        "end": "2027-09-09"
+      },
+      "location": {
+        "city": "Singapore",
+        "country": "Singapore",
+        "region": "Asia-Pacific"
+      },
+      "format": "in-person",
+      "url": "https://www.superai.com/singapore",
+      "cfp": {
+        "deadline": "",
+        "url": "https://www.superai.com/singapore/speakers",
+        "status": "open"
+      },
+      "categories": [
+        "AI / 機械学習",
+        "ビジネス / DX"
+      ],
+      "topics": [
+        "AI industry",
+        "startups",
+        "enterprise AI"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "アジアの大型AIカンファレンス。AI業界全般を扱い、Marina Bay Sandsで開催。登壇応募を受付中。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "mlcon-new-york-north-america-2027",
+      "name": "MLcon New York 2027",
+      "dates": {
+        "start": "2027-10-04",
+        "end": "2027-10-08"
+      },
+      "location": {
+        "city": "New York",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "hybrid",
+      "url": "https://mlconference.ai/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "generative AI",
+        "ML engineering",
+        "MLOps"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "S&S Media主催の機械学習カンファレンスのニューヨーク版。生成AI、機械学習エンジニアリング、MLOpsを扱う。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "world-summit-ai-amsterdam-eu-2027",
+      "name": "World Summit AI 2027 (Amsterdam)",
+      "dates": {
+        "start": "2027-10-06",
+        "end": "2027-10-07"
+      },
+      "location": {
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "region": "Europe"
+      },
+      "format": "in-person",
+      "url": "https://worldsummit.ai/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "AI / 機械学習",
+        "ビジネス / DX"
+      ],
+      "topics": [
+        "AI governance",
+        "enterprise AI",
+        "AI research"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "Inspired Minds主催の国際AIサミット。AIの研究、ガバナンス、実装を扱い、Taets Art & Event Parkで開催。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "the-ai-conference-sf-north-america-2027",
+      "name": "The AI Conference 2027",
+      "dates": {
+        "start": "2027-10-12",
+        "end": "2027-10-14"
+      },
+      "location": {
+        "city": "San Francisco",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "in-person",
+      "url": "https://aiconference.com/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "AGI",
+        "LLM",
+        "AI agents",
+        "AI infrastructure"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "AGI、LLM、エージェント、AI基盤、アラインメントなどを扱うAIカンファレンス。2027年はMoscone Westで開催。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "ai-big-data-expo-europe-eu-2027",
+      "name": "AI & Big Data Expo Europe 2027",
+      "dates": {
+        "start": "2027-10-19",
+        "end": "2027-10-20"
+      },
+      "location": {
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "region": "Europe"
+      },
+      "format": "in-person",
+      "url": "https://www.ai-expo.net/europe/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "AI / 機械学習",
+        "データインテリジェンス"
+      ],
+      "topics": [
+        "enterprise AI",
+        "agentic AI",
+        "big data"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "TechEx Europeの一環として開かれるAI・ビッグデータの展示会。会場はアムステルダムのRAI。無料パスと有料パスがある。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "platformcon-live-day-sydney-apac-2027",
+      "name": "PlatformCon 2027 Live Day Sydney",
+      "dates": {
+        "start": "2027-10-27",
+        "end": "2027-10-27"
+      },
+      "location": {
+        "city": "Sydney",
+        "country": "Australia",
+        "region": "Asia-Pacific"
+      },
+      "format": "in-person",
+      "url": "https://platformcon.com/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "クラウド / インフラ"
+      ],
+      "topics": [
+        "platform-engineering",
+        "internal-developer-platform",
+        "devops"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "プラットフォームエンジニアリングのカンファレンスPlatformConのシドニー開催日。サンフランシスコ、ロンドン、ニューヨークに続く拠点。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "mlcon-berlin-eu-2027",
+      "name": "MLcon Berlin 2027",
+      "dates": {
+        "start": "2027-11-15",
+        "end": "2027-11-19"
+      },
+      "location": {
+        "city": "Berlin",
+        "country": "Germany",
+        "region": "Europe"
+      },
+      "format": "hybrid",
+      "url": "https://mlconference.ai/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "generative AI",
+        "ML engineering",
+        "MLOps"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "S&S Media主催の機械学習カンファレンスのベルリン版。生成AI、機械学習エンジニアリング、MLOpsを扱う。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "ieee-cai-apac-2027",
+      "name": "IEEE CAI 2027 (IEEE Conference on Artificial Intelligence)",
+      "dates": {
+        "start": "2027-11-30",
+        "end": "2027-12-02"
+      },
+      "location": {
+        "city": "Singapore",
+        "country": "Singapore",
+        "region": "Asia-Pacific"
+      },
+      "format": "in-person",
+      "url": "https://cai.ieee.org/2027/",
+      "cfp": {
+        "deadline": "2027-03-31",
+        "url": "https://cai.ieee.org/2027/author-information/call-for-papers/",
+        "status": "open"
+      },
+      "categories": [
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "artificial intelligence",
+        "industry applications",
+        "research"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "AIの応用と産業分野を扱うIEEEの国際会議。Marina Bay Sandsで開催。論文締切は2027/3/31、投稿サイトは後日公開。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
+    },
+    {
+      "id": "ai-summit-new-york-north-america-2027",
+      "name": "The AI Summit New York 2027",
+      "dates": {
+        "start": "2027-12-08",
+        "end": "2027-12-09"
+      },
+      "location": {
+        "city": "New York",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "in-person",
+      "url": "https://newyork.theaisummit.com/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "AI / 機械学習",
+        "ビジネス / DX"
+      ],
+      "topics": [
+        "enterprise AI",
+        "commercial AI",
+        "generative AI"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "Informa主催の商用・エンタープライズAIイベントのニューヨーク版。会場はJavits Center。2027年の登壇募集は未発表。",
+      "status": "upcoming",
+      "first_seen": "2026-W52",
+      "last_updated": "2026-W52"
     }
   ]
 }
