@@ -1,5 +1,5 @@
-# Conference Summary (308 total: 142 upcoming, 0 ongoing, 166 ended)
-# Generated: 2026-12-21
+# Conference Summary (318 total: 152 upcoming, 0 ongoing, 166 ended)
+# Generated: 2026-12-28
 # Format: id | name | start~end | region | status | categories
 
 aaai-apac-2026 | AAAI 2026 (40th AAAI Conference on Artificial Intelligence) | 2026-01-20~2026-01-27 | Asia-Pacific | ended | AI / 機械学習
@@ -180,6 +180,7 @@ cyber-security-cloud-expo-global-eu-2027 | Cyber Security & Cloud Expo Global 20
 digital-transformation-week-global-eu-2027 | Digital Transformation Week Global 2027 | 2027-02-03~2027-02-04 | Europe | upcoming | ビジネス / DX, クラウド / インフラ
 cisco-live-emea-eu-2027 | Cisco Live EMEA 2027 | 2027-02-08~2027-02-12 | Europe | upcoming | クラウド / インフラ
 ai-devworld-north-america-2027 | AI DevWorld 2027 | 2027-02-09~2027-02-11 | North America | upcoming | AI / 機械学習
+developerweek-north-america-2027 | DeveloperWeek 2027 | 2027-02-09~2027-02-11 | North America | upcoming | クラウド / インフラ, データエンジニアリング
 world-ai-cannes-festival-eu-2027 | World AI Cannes Festival 2027 (WAICF) | 2027-02-10~2027-02-11 | Europe | upcoming | ビジネス / DX, AI / 機械学習
 wsdm-apac-2027 | WSDM 2027 (20th ACM International Conference on Web Search and Data Mining) | 2027-02-15~2027-02-19 | Asia-Pacific | upcoming | AI / 機械学習, データインテリジェンス
 aaai-north-america-2027 | AAAI-27 (41st AAAI Conference on Artificial Intelligence) | 2027-02-16~2027-02-23 | North America | upcoming | AI / 機械学習
@@ -191,6 +192,7 @@ mlds-india-apac-2027 | MLDS 2027 (Machine Learning Developers Summit) | 2027-02-
 cdao-financial-services-north-america-2027 | CDAO Financial Services 2027 | 2027-03-01~2027-03-02 | North America | upcoming | データインテリジェンス, AI / 機械学習
 gartner-cio-lf-vienna-eu-2027 | Gartner CIO Leadership Forum 2027 Vienna | 2027-03-02~2027-03-03 | Europe | upcoming | ビジネス / DX
 datadriven-reltio-north-america-2027 | DataDriven 2027 (Reltio) | 2027-03-02~2027-03-04 | North America | upcoming | データインテリジェンス, AI / 機械学習
+data-management-jp-2027 | データマネジメント2027 | 2027-03-03~2027-03-03 | Japan | upcoming | データプラットフォーム, データインテリジェンス
 ipsj-national-convention-89-jp-2027 | 情報処理学会 第89回全国大会 (IPSJ 89th National Convention) 2027 | 2027-03-04~2027-03-06 | Japan | upcoming | AI / 機械学習
 fabcon-north-america-2027 | Microsoft Fabric Community Conference 2027 (FabCon & SQLCon) | 2027-03-08~2027-03-12 | North America | upcoming | データプラットフォーム, データエンジニアリング
 cpdp-eu-2027 | CPDP 2027 (Computers, Privacy and Data Protection) - 20th Anniversary | 2027-03-08~2027-03-11 | Europe | upcoming | PETs, ビジネス / DX
@@ -211,7 +213,9 @@ iapp-global-summit-north-america-2027 | IAPP Global Summit 2027 (Privacy | AI Go
 ndss-symposium-apac-2027 | NDSS Symposium 2027 (Network and Distributed System Security) | 2027-03-22~2027-03-26 | Asia-Pacific | upcoming | PETs
 gartner-cio-lf-hollywood-north-america-2027 | Gartner CIO Leadership Forum 2027 Hollywood, FL | 2027-03-22~2027-03-23 | North America | upcoming | ビジネス / DX
 biaas-amsterdam-eu-2027 | Business Intelligence and Analytics Summit (BIAAS) 2027 | 2027-03-23~2027-03-24 | Europe | upcoming | データインテリジェンス, ビジネス / DX
+ai-council-north-america-2027 | AI Council 2027 (旧 Data Council) | 2027-03-23~2027-03-24 | North America | upcoming | AI / 機械学習, データエンジニアリング, データプラットフォーム
 aaiml-jp-2027 | AAIML 2027 (2nd International Conference on Advances in Artificial Intelligence and Machine Learning) | 2027-03-29~2027-03-31 | Asia-Pacific | upcoming | AI / 機械学習
+datacraft-apac-2027 | DataCraft 2027 | 2027-03-31~2027-03-31 | Asia-Pacific | upcoming | データエンジニアリング, データプラットフォーム
 aws-summit-london-eu-2027 | AWS Summit London 2027 | 2027-04-01~2027-04-01 | Europe | upcoming | クラウド / インフラ
 aws-summit-paris-eu-2027 | AWS Summit Paris 2027 | 2027-04-01~2027-04-01 | Europe | upcoming | クラウド / インフラ
 fheorg-conference-north-america-2027 | FHE.org Conference 2027 (6th Annual) | 2027-04-04~2027-04-04 | North America | upcoming | PETs
@@ -226,18 +230,21 @@ google-cloud-next-north-america-2027 | Google Cloud Next 2027 | 2027-04-13~2027-
 qcon-london-eu-2027 | QCon London 2027 | 2027-04-13~2027-04-15 | Europe | upcoming | クラウド / インフラ, データエンジニアリング
 analytics-unite-north-america-2027 | Analytics Unite 2027 | 2027-04-14~2027-04-16 | North America | upcoming | データインテリジェンス, ビジネス / DX
 mlcon-amsterdam-eu-2027 | MLcon Amsterdam 2027 | 2027-04-19~2027-04-23 | Europe | upcoming | AI / 機械学習
+data-engineering-open-forum-north-america-2027 | Data Engineering Open Forum 2027 (DEOF) | 2027-04-20~2027-04-20 | North America | upcoming | データエンジニアリング, データプラットフォーム
 nextech-week-spring-jp-2027 | NexTech Week 2027 春 | 2027-04-21~2027-04-23 | Japan | upcoming | ビジネス / DX
 aim-orlando-north-america-2027 | AIM 2027 (4th International Conference on Artificial Intelligence and Machine Learning) | 2027-04-26~2027-04-28 | North America | upcoming | AI / 機械学習
 iclr-north-america-2027 | ICLR 2027 (15th International Conference on Learning Representations) | 2027-04-26~2027-04-30 | North America | upcoming | AI / 機械学習
 money2020-asia-apac-2027 | Money20/20 Asia 2027 | 2027-04-27~2027-04-29 | Asia-Pacific | upcoming | ビジネス / DX
 dtx-manchester-eu-2027 | DTX Manchester 2027 (Digital Transformation Expo) | 2027-04-28~2027-04-29 | Europe | upcoming | ビジネス / DX, クラウド / インフラ
 aamas-apac-2027 | AAMAS 2027 (26th International Conference on Autonomous Agents and Multiagent Systems) | 2027-05-03~2027-05-07 | Asia-Pacific | upcoming | AI / 機械学習
+data-platform-next-step-eu-2027 | Data Platform Next Step 2027 | 2027-05-03~2027-05-04 | Europe | upcoming | データプラットフォーム, データエンジニアリング
 cio-transformation-assembly-amsterdam-eu-2027 | European Digital Enterprise CIO Transformation Assembly – May 2027 (Amsterdam) | 2027-05-04~2027-05-05 | Europe | upcoming | ビジネス / DX
 coling-apac-2027 | COLING 2027 (32nd International Conference on Computational Linguistics) | 2027-05-09~2027-05-14 | Asia-Pacific | upcoming | AI / 機械学習
 www-eu-2027 | ACM Web Conference 2027 (WWW 2027) | 2027-05-10~2027-05-14 | Europe | upcoming | AI / 機械学習, データインテリジェンス
 odsc-east-north-america-2027 | ODSC AI East 2027 | 2027-05-10~2027-05-12 | North America | upcoming | AI / 機械学習, データインテリジェンス
 gartner-da-summit-london-eu-2027 | Gartner Data & Analytics Summit London 2027 (EMEA) | 2027-05-10~2027-05-12 | Europe | upcoming | データインテリジェンス, データプラットフォーム, ビジネス / DX
 data-summit-north-america-2027 | Data Summit 2027 | 2027-05-12~2027-05-13 | North America | upcoming | データインテリジェンス, AI / 機械学習
+data-engineering-summit-india-apac-2027 | Data Engineering Summit 2027 (DES, India) | 2027-05-13~2027-05-14 | Asia-Pacific | upcoming | データエンジニアリング, AI / 機械学習
 icassp-north-america-2027 | ICASSP 2027 (IEEE International Conference on Acoustics, Speech, and Signal Processing) | 2027-05-16~2027-05-21 | North America | upcoming | AI / 機械学習
 icde-eu-2027 | ICDE 2027 (43rd IEEE International Conference on Data Engineering) | 2027-05-17~2027-05-21 | Europe | upcoming | データインテリジェンス
 open-source-summit-north-america-2027 | Open Source Summit North America 2027 | 2027-05-17~2027-05-19 | North America | upcoming | クラウド / インフラ, データエンジニアリング
@@ -247,7 +254,9 @@ data-innovation-summit-eu-2027 | Data Innovation Summit 2027 (Nordics) | 2027-05
 mit-sloan-cio-symposium-north-america-2027 | MIT Sloan CIO Symposium 2027 | 2027-05-18~2027-05-18 | North America | upcoming | ビジネス / DX, AI / 機械学習
 enterprise-it-conference-jp-2027 | Enterprise IT CONFERENCE 2027 | 2027-05-18~2027-05-18 | Japan | upcoming | ビジネス / DX, AI / 機械学習
 cloud-ai-infrastructure-frankfurt-eu-2027 | Cloud & AI Infrastructure Frankfurt 2027 | 2027-05-19~2027-05-20 | Europe | upcoming | クラウド / インフラ, AI / 機械学習
+iceberg-summit-north-america-2027 | Iceberg Summit 2027 | 2027-05-19~2027-05-20 | North America | upcoming | データプラットフォーム, データエンジニアリング
 idc-cio-summit-uk-eu-2027 | IDC CIO Summit UK 2027 (The CIO Shift 2027) | 2027-05-20~2027-05-20 | Europe | upcoming | ビジネス / DX
+data-conference-switzerland-eu-2027 | Data Conference Switzerland 2027 | 2027-05-21~2027-05-21 | Europe | upcoming | データプラットフォーム, データインテリジェンス
 devopscon-san-diego-north-america-2027 | DevOpsCon San Diego 2027 | 2027-05-24~2027-05-28 | North America | upcoming | クラウド / インフラ
 mlcon-san-diego-north-america-2027 | MLcon San Diego 2027 | 2027-05-24~2027-05-28 | North America | upcoming | AI / 機械学習
 red-hat-summit-north-america-2027 | Red Hat Summit 2027 | 2027-05-25~2027-05-27 | North America | upcoming | クラウド / インフラ
@@ -298,6 +307,7 @@ superai-singapore-apac-2027 | SuperAI Singapore 2027 | 2027-09-08~2027-09-09 | A
 dbt-summit-north-america-2027 | dbt Summit 2027 | 2027-09-13~2027-09-16 | North America | upcoming | データエンジニアリング, データプラットフォーム
 iapp-psr-aigg-north-america-2027 | IAPP Privacy. Security. Risk. + AI Governance Global 2027 | 2027-09-14~2027-09-17 | North America | upcoming | PETs, ビジネス / DX
 open-source-summit-europe-eu-2027 | Open Source Summit Europe 2027 | 2027-09-20~2027-09-22 | Europe | upcoming | クラウド / インフラ, データエンジニアリング
+big-data-ldn-eu-2027 | Big Data LDN 2027 | 2027-09-22~2027-09-23 | Europe | upcoming | データインテリジェンス, データエンジニアリング, AI / 機械学習
 iccv-apac-2027 | ICCV 2027 (IEEE/CVF International Conference on Computer Vision) | 2027-10-02~2027-10-08 | Asia-Pacific | upcoming | AI / 機械学習
 mlcon-new-york-north-america-2027 | MLcon New York 2027 | 2027-10-04~2027-10-08 | North America | upcoming | AI / 機械学習
 world-summit-ai-amsterdam-eu-2027 | World Summit AI 2027 (Amsterdam) | 2027-10-06~2027-10-07 | Europe | upcoming | AI / 機械学習, ビジネス / DX

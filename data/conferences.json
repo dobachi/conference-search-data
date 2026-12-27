@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-28",
   "conferences": [
     {
       "name": "AAAI 2026 (40th AAAI Conference on Artificial Intelligence)",
@@ -5096,9 +5096,9 @@
       "format": "hybrid",
       "url": "https://www.databricks.com/dataaisummit",
       "cfp": {
-        "deadline": "",
-        "url": "",
-        "status": "not-announced"
+        "deadline": "2027-01-29",
+        "url": "https://www.databricks.com/dataaisummit/call-for-presentations",
+        "status": "open"
       },
       "categories": [
         "データプラットフォーム",
@@ -5120,7 +5120,7 @@
       "status": "upcoming",
       "id": "databricks-data-ai-summit-north-america-2027",
       "first_seen": "2026-W33",
-      "last_updated": "2026-W33"
+      "last_updated": "2026-W53"
     },
     {
       "name": "Data Spaces Week 2026",
@@ -5708,9 +5708,9 @@
       "format": "in-person",
       "url": "https://www.dbta.com/datasummit/",
       "cfp": {
-        "deadline": "",
-        "url": "",
-        "status": "not-announced"
+        "deadline": "2026-12-11",
+        "url": "https://www.dbta.com/2027/CallForSpeakers.aspx",
+        "status": "closed"
       },
       "categories": [
         "データインテリジェンス",
@@ -5727,7 +5727,7 @@
       "summary": "DBTA主催のデータ管理・分析・AI実務者向けカンファレンス。Hyatt Regency Bostonで開催。",
       "status": "upcoming",
       "first_seen": "2026-W34",
-      "last_updated": "2026-W34"
+      "last_updated": "2026-W53"
     },
     {
       "id": "icde-eu-2027",
@@ -9348,10 +9348,10 @@
       ],
       "cost": "unknown",
       "recurring": true,
-      "summary": "dbt Labs主催のアナリティクスエンジニアリング年次カンファレンス（旧Coalesce）。ラスベガス開催。日程と都市のみ公表済みで、ウェイトリスト受付中。会場・CFPは未発表。",
+      "summary": "dbt Labs主催のアナリティクスエンジニアリング年次カンファレンス（旧Coalesce）。ラスベガス開催。会場はResorts World Las Vegas。ウェイトリスト受付中、CFPは未発表。",
       "status": "upcoming",
       "first_seen": "2026-W41",
-      "last_updated": "2026-W44",
+      "last_updated": "2026-W53",
       "notes": "notes/conferences/dbt-summit-north-america-2027.md"
     },
     {
@@ -11209,6 +11209,376 @@
       "status": "upcoming",
       "first_seen": "2026-W52",
       "last_updated": "2026-W52"
+    },
+    {
+      "id": "developerweek-north-america-2027",
+      "name": "DeveloperWeek 2027",
+      "dates": {
+        "start": "2027-02-09",
+        "end": "2027-02-11"
+      },
+      "location": {
+        "city": "Santa Clara",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "in-person",
+      "url": "https://www.developerweek.com/",
+      "cfp": {
+        "deadline": "",
+        "url": "https://www.developerweek.com/speakers/apply-to-speak/",
+        "status": "closed"
+      },
+      "categories": [
+        "クラウド / インフラ",
+        "データエンジニアリング"
+      ],
+      "topics": [
+        "software development",
+        "AI engineering",
+        "cloud native",
+        "data management",
+        "DevSecOps"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "ソフトウェア開発とAIエンジニアリングの大規模カンファレンス。データ管理・エンジニアリングの専用トラックを持ち、AI DevWorldなど4会議を併催。",
+      "status": "upcoming",
+      "first_seen": "2026-W53",
+      "last_updated": "2026-W53"
+    },
+    {
+      "id": "data-management-jp-2027",
+      "name": "データマネジメント2027",
+      "dates": {
+        "start": "2027-03-03",
+        "end": "2027-03-03"
+      },
+      "location": {
+        "city": "Tokyo",
+        "country": "Japan",
+        "region": "Japan"
+      },
+      "format": "in-person",
+      "url": "https://event-entry.net/dm2027/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "データプラットフォーム",
+        "データインテリジェンス"
+      ],
+      "topics": [
+        "data-management",
+        "data-governance",
+        "data-quality",
+        "AI-ready-data",
+        "JDMC"
+      ],
+      "cost": "free",
+      "recurring": true,
+      "summary": "JDMCとインプレス主催の国内データマネジメント年次カンファレンス。テーマは「AI時代、データはReadyからTrustへ」。京王プラザホテルで開催、定員1,200名。事前登録は2027年1月下旬開始予定。",
+      "status": "upcoming",
+      "first_seen": "2026-W53",
+      "last_updated": "2026-W53"
+    },
+    {
+      "id": "ai-council-north-america-2027",
+      "name": "AI Council 2027 (旧 Data Council)",
+      "dates": {
+        "start": "2027-03-23",
+        "end": "2027-03-24"
+      },
+      "location": {
+        "city": "San Francisco",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "in-person",
+      "url": "https://www.aicouncil.com/",
+      "cfp": {
+        "deadline": "2026-12-18",
+        "url": "https://www.aicouncil.com/apply-to-speak",
+        "status": "closed"
+      },
+      "categories": [
+        "AI / 機械学習",
+        "データエンジニアリング",
+        "データプラットフォーム"
+      ],
+      "topics": [
+        "AI engineering",
+        "data infrastructure",
+        "inference systems",
+        "agent infrastructure",
+        "AI security"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "旧Data Council。ベンダー中立・コミュニティ運営の技術カンファレンスで、AI向けデータ基盤や推論システム、エージェント基盤を扱う。Palace Hotelで開催。",
+      "status": "upcoming",
+      "first_seen": "2026-W53",
+      "last_updated": "2026-W53"
+    },
+    {
+      "id": "datacraft-apac-2027",
+      "name": "DataCraft 2027",
+      "dates": {
+        "start": "2027-03-31",
+        "end": "2027-03-31"
+      },
+      "location": {
+        "city": "Tel Aviv",
+        "country": "Israel",
+        "region": "Asia-Pacific"
+      },
+      "format": "in-person",
+      "url": "https://www.datacraft.build/",
+      "cfp": {
+        "deadline": "2027-01-16",
+        "url": "https://sessionize.com/datacraft-2027",
+        "status": "open"
+      },
+      "categories": [
+        "データエンジニアリング",
+        "データプラットフォーム"
+      ],
+      "topics": [
+        "data pipelines",
+        "dbt",
+        "streaming",
+        "lakehouse",
+        "data quality"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "イスラエルのデータ実務者向け1日カンファレンス。アーキテクチャ、パイプライン、変換、基盤のスケールなど、現場の実践事例に絞った講演で構成する。",
+      "status": "upcoming",
+      "first_seen": "2026-W53",
+      "last_updated": "2026-W53"
+    },
+    {
+      "id": "data-engineering-open-forum-north-america-2027",
+      "name": "Data Engineering Open Forum 2027 (DEOF)",
+      "dates": {
+        "start": "2027-04-20",
+        "end": "2027-04-20"
+      },
+      "location": {
+        "city": "South San Francisco",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "in-person",
+      "url": "https://www.dataengineeringopenforum.com/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "データエンジニアリング",
+        "データプラットフォーム"
+      ],
+      "topics": [
+        "data engineering",
+        "data infrastructure",
+        "community",
+        "AI"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "Data Engineer Things（DET）主催のデータエンジニアリングコミュニティカンファレンス。South San Francisco Conference Centerで開催。CFPの詳細は近日公開予定。",
+      "status": "upcoming",
+      "first_seen": "2026-W53",
+      "last_updated": "2026-W53"
+    },
+    {
+      "id": "data-platform-next-step-eu-2027",
+      "name": "Data Platform Next Step 2027",
+      "dates": {
+        "start": "2027-05-03",
+        "end": "2027-05-04"
+      },
+      "location": {
+        "city": "Aarhus",
+        "country": "Denmark",
+        "region": "Europe"
+      },
+      "format": "in-person",
+      "url": "https://dataplatformnextstep.com/",
+      "cfp": {
+        "deadline": "2027-01-13",
+        "url": "https://sessionize.com/data-platform-next-step/",
+        "status": "open"
+      },
+      "categories": [
+        "データプラットフォーム",
+        "データエンジニアリング"
+      ],
+      "topics": [
+        "microsoft fabric",
+        "azure",
+        "databricks",
+        "data engineering",
+        "data governance"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "ボランティア運営の欧州データ基盤カンファレンス。Microsoft Fabric・Azure・Databricksを中心に、初日は研修、2日目は講演。CFPは講演枠のみ受付中（研修枠は2026-12-10締切済み）。",
+      "status": "upcoming",
+      "first_seen": "2026-W53",
+      "last_updated": "2026-W53"
+    },
+    {
+      "id": "data-engineering-summit-india-apac-2027",
+      "name": "Data Engineering Summit 2027 (DES, India)",
+      "dates": {
+        "start": "2027-05-13",
+        "end": "2027-05-14"
+      },
+      "location": {
+        "city": "Bengaluru",
+        "country": "India",
+        "region": "Asia-Pacific"
+      },
+      "format": "in-person",
+      "url": "https://des.analyticsindiamag.com/",
+      "cfp": {
+        "deadline": "",
+        "url": "https://des.analyticsindiamag.com/contact",
+        "status": "open"
+      },
+      "categories": [
+        "データエンジニアリング",
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "data-engineering",
+        "agentic data stack",
+        "data-pipelines",
+        "AI"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "AIM Media House主催、インドのデータエンジニアリング専門カンファレンス第6回。テーマは「The Agentic Data Stack」。NIMHANS Convention Centreで開催。",
+      "status": "upcoming",
+      "first_seen": "2026-W53",
+      "last_updated": "2026-W53"
+    },
+    {
+      "id": "iceberg-summit-north-america-2027",
+      "name": "Iceberg Summit 2027",
+      "dates": {
+        "start": "2027-05-19",
+        "end": "2027-05-20"
+      },
+      "location": {
+        "city": "Santa Clara",
+        "country": "USA",
+        "region": "North America"
+      },
+      "format": "in-person",
+      "url": "https://www.icebergsummit.org/",
+      "cfp": {
+        "deadline": "2027-01-10",
+        "url": "https://sessionize.com/iceberg-summit-2027",
+        "status": "open"
+      },
+      "categories": [
+        "データプラットフォーム",
+        "データエンジニアリング"
+      ],
+      "topics": [
+        "Apache Iceberg",
+        "lakehouse",
+        "Apache Spark",
+        "Apache Flink",
+        "Trino",
+        "table format"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "ASF公認、Apache Iceberg PMC監督のコミュニティカンファレンス第4回。本番事例、内部構造、オープンレイクハウスのエコシステムを扱う。現地開催のみで録画を後日公開。",
+      "status": "upcoming",
+      "first_seen": "2026-W53",
+      "last_updated": "2026-W53"
+    },
+    {
+      "id": "data-conference-switzerland-eu-2027",
+      "name": "Data Conference Switzerland 2027",
+      "dates": {
+        "start": "2027-05-21",
+        "end": "2027-05-21"
+      },
+      "location": {
+        "city": "Zürich",
+        "country": "Switzerland",
+        "region": "Europe"
+      },
+      "format": "in-person",
+      "url": "https://data-conference.ch/",
+      "cfp": {
+        "deadline": "2027-01-31",
+        "url": "https://sessionize.com/data-conference-switzerland-2027/",
+        "status": "open"
+      },
+      "categories": [
+        "データプラットフォーム",
+        "データインテリジェンス"
+      ],
+      "topics": [
+        "microsoft fabric",
+        "databricks",
+        "snowflake",
+        "power bi",
+        "data platform"
+      ],
+      "cost": "paid",
+      "recurring": true,
+      "summary": "スイスのデータコミュニティが運営する1日カンファレンス第3回。Microsoftデータプラットフォームを軸に、DatabricksやSnowflakeの実践事例も扱う。",
+      "status": "upcoming",
+      "first_seen": "2026-W53",
+      "last_updated": "2026-W53"
+    },
+    {
+      "id": "big-data-ldn-eu-2027",
+      "name": "Big Data LDN 2027",
+      "dates": {
+        "start": "2027-09-22",
+        "end": "2027-09-23"
+      },
+      "location": {
+        "city": "London",
+        "country": "UK",
+        "region": "Europe"
+      },
+      "format": "in-person",
+      "url": "https://www.bigdataldn.com/",
+      "cfp": {
+        "deadline": "",
+        "url": "",
+        "status": "not-announced"
+      },
+      "categories": [
+        "データインテリジェンス",
+        "データエンジニアリング",
+        "AI / 機械学習"
+      ],
+      "topics": [
+        "big-data",
+        "data-analytics",
+        "AI",
+        "data-governance"
+      ],
+      "cost": "unknown",
+      "recurring": true,
+      "summary": "英国最大級のデータ・分析・AIカンファレンス兼展示会。Olympia Londonで開催。参加関心登録を受付中。",
+      "status": "upcoming",
+      "first_seen": "2026-W53",
+      "last_updated": "2026-W53"
     }
   ]
 }

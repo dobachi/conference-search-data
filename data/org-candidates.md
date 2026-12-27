@@ -25,3 +25,4 @@
 - 2026-W52 | Computer Vision Foundation (CVF) | https://www.thecvf.com/ | WACV 2027 共催（wacv-north-america-2027）
 - 2026-W52 | IEEE Computer Society | https://www.computer.org/ | WACV 2027 共催（wacv-north-america-2027）、IEEE CAI 2027 関係学会（ieee-cai-apac-2027）
 - 2026-W52 | PowerShell.org | https://powershell.org/ | PowerShell + DevOps Global Summit 2027 主催（powershell-devops-global-summit-north-america-2027）
+- 2026-W53 | Data Engineer Things (DET) | https://www.dataengineeringopenforum.com/ | Data Engineering Open Forum 2027 主催（data-engineering-open-forum-north-america-2027）。URL はイベントサイト、団体サイトは未確認
